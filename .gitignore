@@ -1,0 +1,22 @@
+# Envrionment Variables (Contains Passwords!)
+.env
+
+# Database Output
+scraped_jobs.xlsx
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Project configuration
+.vscode/
